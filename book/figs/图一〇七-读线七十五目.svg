@@ -1,0 +1,70 @@
+<svg viewBox="0 0 780 400" xmlns="http://www.w3.org/2000/svg">
+<rect width="780" height="400" fill="#F1ECE0"/>
+<g font-family="serif">
+<text x="390" y="26" font-size="11.5" fill="#994433" text-anchor="middle" letter-spacing="3">七 十 五 目 · 一 条 读 线</text>
+<text x="390" y="46" font-size="9" fill="#4A443C" text-anchor="middle" letter-spacing="1">从 一 份 文 本 ， 走 到 一 句 话 该 归 到 哪 里</text>
+
+<rect x="40" y="76" width="132" height="96" fill="#F7F0E6" stroke="#D6CEBE"/>
+<text x="106" y="96" font-size="8.5" fill="#994433" text-anchor="middle">他手里有什么</text>
+<text x="106" y="124" font-size="12.5" fill="#25211D" text-anchor="middle" font-weight="600">卷一</text>
+<text x="106" y="142" font-size="9" fill="#4A443C" text-anchor="middle">时代与人</text>
+<text x="106" y="160" font-size="8.5" fill="#4A443C" text-anchor="middle">12 目</text>
+
+<polygon points="184,124 174,119 174,129" fill="#B08A6E"/>
+
+<rect x="188" y="76" width="132" height="96" fill="#F4EDE3" stroke="#D6CEBE"/>
+<text x="254" y="96" font-size="8.5" fill="#994433" text-anchor="middle">他一句一句说了什么</text>
+<text x="254" y="124" font-size="12.5" fill="#25211D" text-anchor="middle" font-weight="600">卷二</text>
+<text x="254" y="142" font-size="9" fill="#4A443C" text-anchor="middle">全文细读</text>
+<text x="254" y="160" font-size="8.5" fill="#4A443C" text-anchor="middle">41 目</text>
+
+<polygon points="332,124 322,119 322,129" fill="#B08A6E"/>
+
+<rect x="336" y="76" width="132" height="96" fill="#F1E9DD" stroke="#B08A6E"/>
+<text x="402" y="96" font-size="8.5" fill="#994433" text-anchor="middle">这些词从哪来</text>
+<text x="402" y="124" font-size="12.5" fill="#25211D" text-anchor="middle" font-weight="600">卷三</text>
+<text x="402" y="142" font-size="9" fill="#4A443C" text-anchor="middle">大词的来历</text>
+<text x="402" y="160" font-size="8.5" fill="#4A443C" text-anchor="middle">8 目</text>
+
+<polygon points="480,124 470,119 470,129" fill="#B08A6E"/>
+
+<rect x="484" y="76" width="132" height="96" fill="#EDE2D3" stroke="#D6CEBE"/>
+<text x="550" y="96" font-size="8.5" fill="#994433" text-anchor="middle">那该怎么办</text>
+<text x="550" y="124" font-size="12.5" fill="#25211D" text-anchor="middle" font-weight="600">卷四</text>
+<text x="550" y="142" font-size="9" fill="#4A443C" text-anchor="middle">补 七 步</text>
+<text x="550" y="160" font-size="8.5" fill="#4A443C" text-anchor="middle">7 目</text>
+
+<polygon points="628,124 618,119 618,129" fill="#B08A6E"/>
+
+<rect x="632" y="76" width="108" height="96" fill="#E7D9C8" stroke="#994433"/>
+<text x="686" y="96" font-size="8.5" fill="#994433" text-anchor="middle">归到哪里</text>
+<text x="686" y="124" font-size="11.5" fill="#25211D" text-anchor="middle" font-weight="600">卷五·末篇</text>
+<text x="686" y="142" font-size="9" fill="#4A443C" text-anchor="middle">两笺与四句</text>
+<text x="686" y="160" font-size="8.5" fill="#4A443C" text-anchor="middle">2 目</text>
+
+<line x1="60" y1="186" x2="720" y2="186" stroke="#D6CEBE"/>
+
+<circle cx="106" cy="200" r="2.5" fill="#994433"/>
+<line x1="106" y1="186" x2="106" y2="200" stroke="#994433"/>
+<text x="114" y="204" font-size="8.5" fill="#25211D">附章丙：北京那间教室（补卷一「天时」的北半边）</text>
+
+<circle cx="254" cy="222" r="2.5" fill="#994433"/>
+<line x1="254" y1="186" x2="254" y2="222" stroke="#994433"/>
+<text x="262" y="226" font-size="8.5" fill="#25211D">附章甲：陆象山一句的出生地（补卷二第一节的来路）</text>
+
+<circle cx="686" cy="244" r="2.5" fill="#994433"/>
+<line x1="686" y1="186" x2="686" y2="244" stroke="#994433"/>
+<text x="676" y="260" font-size="8.5" fill="#25211D" text-anchor="end">附章乙：志，力还是向（补卷五两笺之间）</text>
+
+<rect x="40" y="272" width="480" height="58" fill="#F7F0E6" stroke="#B08A6E"/>
+<text x="56" y="292" font-size="9" fill="#994433">附录三件　只交代底细，不下论断</text>
+<text x="56" y="312" font-size="9" fill="#4A443C">六种（文本怎么查）· 年谱（他手里有什么）· 两支笔（他同时写了什么）</text>
+
+<text x="556" y="292" font-size="8.5" fill="#4A443C">三处岔口，各自只补一处漏：</text>
+<text x="556" y="310" font-size="8.5" fill="#4A443C">读到哪里想问而没处问，就落在那里。</text>
+
+<line x1="60" y1="348" x2="720" y2="348" stroke="#D6CEBE"/>
+<text x="390" y="366" font-size="9.5" fill="#25211D" text-anchor="middle">顺读一条线：境 → 文 → 词 → 补 → 归；逆读只看卷二末段那一处谦；旁读只看卷五两件实物</text>
+<text x="390" y="386" font-size="8" fill="#4A443C" text-anchor="middle" letter-spacing="1">本书补入　只作导览　不作新论</text>
+</g>
+</svg>
