@@ -11,6 +11,10 @@
 """
 import html
 import os
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import daokedao_book as kit
+
 import re
 import sys
 
@@ -20,57 +24,40 @@ MANIFEST = os.path.join(ROOT, "scripts", "manifest.txt")
 OUT = os.path.join(ROOT, "book", "润泽说 道可道之心之力·阅读版.html")
 DOCS = os.path.join(ROOT, "docs", "book.html")
 
-COVER = ( '<div class="cover">'
- '\n'
- ' <div class="b">润泽说\u3000道可道</div>'
- '\n'
- ' <div class="t">心之力</div>'
- '\n'
- ' <div class="s">集成 · 通识 · 义理为主<br>卷首一卷\u3000卷一十目\u3000卷二四十节\u3000卷三八章<br>卷四七目\u3000卷五两笺\u3000附章乙一\u3000附录五种</div>'
- '\n'
- ' <div class="seal">力</div>'
- '\n'
- ' <div class="base">底本：《心之力》最完整版（三十九段，六二二〇字）<br>源流不明，一字不改<br>本册为单文件自包含阅读版 · v2.0.0</div>'
- '\n'
- '</div>'
- '\n'
- '<div class="frontis">'
- '\n'
- ' <div class="q">虽有智者勇者，亦不过布衣下士，<br>未始无转移世运之能。</div>'
- '\n'
- ' <div class="n">——《心之力》第三十三节</div>'
- '\n'
- '</div>')
+COVER = (kit.cover(
+    title="心之力",
+    sub="集 成 · 通 识 · 义 理 为 主",
+    tag="七 十 一 目",
+    seal="力",
+    gatha_first=("宇宙即我心", "我心即宇宙"),          # 右列，先读
+    gatha_second=("虽有智者勇者", "亦不过布衣下士"),  # 左列，后读
+    meta=["底本　三十九段 六二二〇字", "参证　戊寅跋 祭陵文", "二〇二六年十二月"],
+) + kit.frontis(
+    title="心之力",
+    sub="最完整版 · 逐段释读",
+    author="润泽",
+    lines=[("底本", "《心之力》最完整版，三十九段，六二二〇字"),
+           ("体例", "卷首一 · 卷一十目 · 卷二四十节 · 卷三八章"),
+           ("续卷", "卷四七目 · 卷五两笺 · 附章乙一 · 附录五种"),
+           ("版本", "v2.0.0 · 二〇二六年十二月")],
+    seal="力",
+))
 
-EXTRA_CSS = """
-.chap{page-break-before:always}
-.chap .cm{font-size:12px;letter-spacing:.24em;color:#994433;margin-top:8px}
-.chap h1{font-size:27px;line-height:1.5;margin:12px 0 6px;font-weight:600}
-.chap .cs{font-size:13.5px;color:#4A443C;line-height:1.9;margin-bottom:8px;border-bottom:1px solid #D6CEBE;padding-bottom:14px}
-.cover{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;page-break-after:always}
-.cover .b{font-size:15px;letter-spacing:.5em;color:#4A443C;margin-bottom:26px}
-.cover .t{font-size:44px;letter-spacing:.14em;font-weight:600;color:#25211D}
-.cover .s{font-size:14px;color:#4A443C;letter-spacing:.14em;margin-top:22px;line-height:2.1}
-.cover .seal{width:64px;height:64px;border:2.5px solid #994433;color:#994433;display:flex;align-items:center;justify-content:center;font-size:22px;margin-top:34px}
-.cover .base{font-size:12px;color:#4A443C;margin-top:30px;letter-spacing:.08em;line-height:1.9}
-.frontis{page-break-after:always;min-height:70vh;display:flex;flex-direction:column;justify-content:center;padding:40px 8px}
-.frontis .q{font-size:19px;line-height:2.2;color:#25211D;border:none;background:none;padding:0;margin:0 0 18px}
-.frontis .n{font-size:12px;color:#994433;letter-spacing:.16em;margin-top:10px}
-.toc{padding-top:10px}
-.toc h2{font-size:22px;margin:0 0 18px;font-weight:600;letter-spacing:.1em}
-.toc-v{margin:0 0 22px}
-.toc-v h3{font-size:13px;letter-spacing:.24em;color:#994433;margin:0 0 8px;font-weight:600;border-bottom:1px solid #D6CEBE;padding-bottom:6px}
-.toc-v ul{list-style:none;padding:0;margin:0}
-.toc-v li{font-size:14px;line-height:2.0}
-.toc-v a{color:#25211D;text-decoration:none}
-.toc-v a:hover{color:#994433}
+EXTRA_CSS = (":root{--brown:#7C6D5C;--ochre:#994433}\n"
+  + kit.COVER_CSS
+  + """
 .sutra{margin:22px 0 20px;padding:22px 26px 20px;border-left:4px solid #994433;background:#F1ECE0;font-size:17px;line-height:2.0;letter-spacing:.04em}
 .sutra .n{display:block;font-size:11.5px;letter-spacing:.22em;color:#994433;margin-bottom:10px}
 .om{display:inline-block;background:#EDE4D6;border:1px dashed #B08A6E;color:#7A3A22;padding:1px 8px;font-size:13px}
 .cold{margin:24px 0;padding:18px 22px;background:#EDE4D6;border:1px solid #C9AE93}
 .cold .h{font-size:12px;letter-spacing:.22em;color:#7A3A22;margin-bottom:8px}
 .foot{margin-top:32px;padding-top:14px;border-top:1px solid #D6CEBE;font-size:12.5px;color:#4A443C;line-height:1.9}
-"""
+@page{size:A4;margin:0}
+@media print{.cover{break-after:page;margin-bottom:0}}
+@media(max-width:660px){.page{padding:32px 18px 80px}}
+""" + "@media(max-width:640px){" + kit.COVER_MQ + "}" + """
+@media(max-width:640px){.frontis .fmeta{font-size:11px;line-height:2.2}}
+""")
 
 
 def read(p):
