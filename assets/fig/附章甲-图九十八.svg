@@ -1,0 +1,55 @@
+<svg viewBox="0 0 780 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ttl">
+<title id="ttl">一句的出生地：十年之疑 · 一次之省 · 一句传世，与原序改序之辨</title>
+<defs>
+  <symbol id="stage" overflow="visible">
+    <rect x="0" y="0" width="200" height="88" fill="none" stroke="#7C6D5C" stroke-width="1"/>
+    <rect x="4" y="4" width="192" height="80" fill="none" stroke="#EDE4D6" stroke-width="1"/>
+  </symbol>
+  <symbol id="arrow" overflow="visible">
+    <path d="M0 0 L14 7 L0 14 Z" fill="#7C6D5C"/>
+  </symbol>
+</defs>
+<g id="L1-paper" data-color="#F7F4EE"><title>纸</title>
+  <rect x="0" y="0" width="780" height="420" fill="#F7F4EE"/>
+</g>
+<g id="L2-frame" data-color="#DCD5C8"><title>框线</title>
+  <rect x="10" y="12" width="760" height="396" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="20" y="22" width="740" height="376" fill="none" stroke="#F1ECE0" stroke-width="1"/>
+  <line x1="68" y1="250" x2="712" y2="250" stroke="#DCD5C8" stroke-width="1"/>
+</g>
+<g id="L3-shape" data-color="#7C6D5C"><title>三阶与箭头</title>
+  <use href="#stage" x="60" y="86"/>
+  <use href="#stage" x="290" y="86"/>
+  <use href="#stage" x="520" y="86"/>
+  <line x1="262" y1="130" x2="286" y2="130" stroke="#7C6D5C" stroke-width="1"/>
+  <use href="#arrow" x="274" y="123"/>
+  <line x1="492" y1="130" x2="516" y2="130" stroke="#7C6D5C" stroke-width="1"/>
+  <use href="#arrow" x="504" y="123"/>
+</g>
+<g id="L4-label" data-color="#25211D"><title>文字</title>
+  <text x="390" y="50" text-anchor="middle" font-size="15" letter-spacing="3" fill="#25211D">一句的出生地</text>
+  <text x="160" y="116" text-anchor="middle" font-size="13" fill="#25211D">一　十年之疑</text>
+  <text x="160" y="142" text-anchor="middle" font-size="11" fill="#4A443C">读书 · 访友 · 问难</text>
+  <text x="160" y="162" text-anchor="middle" font-size="11" fill="#4A443C">历十三年</text>
+  <text x="390" y="116" text-anchor="middle" font-size="13" fill="#25211D">二　一次之省</text>
+  <text x="390" y="142" text-anchor="middle" font-size="11" fill="#4A443C">落地只一瞬</text>
+  <text x="390" y="162" text-anchor="middle" font-size="11" fill="#4A443C">讲得清来路</text>
+  <text x="620" y="116" text-anchor="middle" font-size="13" fill="#25211D">三　一句传世</text>
+  <text x="620" y="142" text-anchor="middle" font-size="11" fill="#4A443C">抄的人只抄这一层</text>
+  <text x="620" y="162" text-anchor="middle" font-size="11" fill="#4A443C">于是只剩句子</text>
+  <text x="68" y="206" text-anchor="start" font-size="11" fill="#7C6D5C">原　序</text>
+  <text x="390" y="206" text-anchor="middle" font-size="14" letter-spacing="1" fill="#25211D">宇宙便是吾心，吾心即是宇宙</text>
+  <text x="390" y="272" text-anchor="middle" font-size="14" letter-spacing="1" fill="#25211D">宇宙即我心，我心即宇宙</text>
+  <text x="390" y="230" text-anchor="middle" font-size="10" fill="#9A9186">此心同也，此理同也——人人本具</text>
+  <text x="390" y="296" text-anchor="middle" font-size="10" fill="#9A9186">唯我独大——一字之序，只差一步</text>
+  <text x="68" y="272" text-anchor="start" font-size="11" fill="#994433">改　序</text>
+  <text x="390" y="322" text-anchor="middle" font-size="11" letter-spacing="1" fill="#994433">跳过十年，只留一句</text>
+</g>
+<g id="L5-emphasis" data-color="#994433"><title>赭</title>
+  <line x1="310" y1="64" x2="470" y2="64" stroke="#994433" stroke-width="1"/>
+</g>
+<g id="L6-note" data-color="#7C6D5C"><title>注</title>
+  <text x="390" y="360" text-anchor="middle" font-size="11" fill="#7C6D5C">判据：一句能传世，看它背后有没有那十年</text>
+  <text x="390" y="384" text-anchor="middle" font-size="11" fill="#7C6D5C">反证：慧能·阳明不在此列——十年是路，不是唯一的门</text>
+</g>
+</svg>

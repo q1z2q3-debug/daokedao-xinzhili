@@ -54,6 +54,9 @@ EXTRA_CSS = (":root{--brown:#7C6D5C;--ochre:#994433}\n"
 .foot{margin-top:32px;padding-top:14px;border-top:1px solid #D6CEBE;font-size:12.5px;color:#4A443C;line-height:1.9}
 @page{size:A4;margin:0}
 @media print{.cover{break-after:page;margin-bottom:0}}
+section.chap + section.chap{margin-top:104px;padding-top:52px;border-top:3px double #D6CEBE}
+.chap .cm{font-size:12px;letter-spacing:.24em;color:#994433;margin-bottom:10px}
+
 @media(max-width:660px){.page{padding:32px 18px 80px}}
 """ + "@media(max-width:640px){" + kit.COVER_MQ + "}" + """
 @media(max-width:640px){.frontis .fmeta{font-size:11px;line-height:2.2}}
@@ -100,6 +103,9 @@ def main():
         body = s.replace(hm.group(0), "", 1) if hm else s
         body = re.sub(r'^.*?<div class="page">', "", body, count=1, flags=re.S)
         body = re.sub(r"</div>\s*</body>.*$", "", body, flags=re.S).strip()
+        # 合卷内唯一化：分层 SVG 的图层 id 在单章里是规范名，合卷后会重复，
+        # 构建时给每章的 L1..L6 层 id 加章后缀（层 id 不被 <use> 引用，改名安全）
+        body = re.sub(r'id="(L[1-6]-[a-z]+)"', lambda m: 'id="%s_k%d"' % (m.group(1), i), body)
         aid = "k%d" % i
         sections.append(
             '<section class="chap" id="%s"><div class="cm">%s</div><h1>%s</h1>%s%s</section>'
