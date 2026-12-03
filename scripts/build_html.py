@@ -20,17 +20,27 @@ MANIFEST = os.path.join(ROOT, "scripts", "manifest.txt")
 OUT = os.path.join(ROOT, "book", "润泽说 道可道之心之力·阅读版.html")
 DOCS = os.path.join(ROOT, "docs", "book.html")
 
-COVER = """<div class="cover">
- <div class="b">润泽说　道可道</div>
- <div class="t">心之力</div>
- <div class="s">集成 · 通识 · 义理为主<br>四卷三十五章 · 附考据二种</div>
- <div class="seal">力</div>
- <div class="base">底本：网络通行本（源流不明，一字不改）<br>本册为单文件自包含阅读版</div>
-</div>
-<div class="frontis">
- <div class="q">虽有智者勇者，亦不过布衣下士，<br>未始无转移世运之能。</div>
- <div class="n">——《心之力》第十一节</div>
-</div>"""
+COVER = ( '<div class="cover">'
+ '\n'
+ ' <div class="b">润泽说\u3000道可道</div>'
+ '\n'
+ ' <div class="t">心之力</div>'
+ '\n'
+ ' <div class="s">集成 · 通识 · 义理为主<br>卷首一卷\u3000卷一十目\u3000卷二四十节\u3000卷三八章<br>卷四七目\u3000卷五两笺\u3000附章乙一\u3000附录五种</div>'
+ '\n'
+ ' <div class="seal">力</div>'
+ '\n'
+ ' <div class="base">底本：《心之力》最完整版（三十九段，六二二〇字）<br>源流不明，一字不改<br>本册为单文件自包含阅读版 · v2.0.0</div>'
+ '\n'
+ '</div>'
+ '\n'
+ '<div class="frontis">'
+ '\n'
+ ' <div class="q">虽有智者勇者，亦不过布衣下士，<br>未始无转移世运之能。</div>'
+ '\n'
+ ' <div class="n">——《心之力》第三十三节</div>'
+ '\n'
+ '</div>')
 
 EXTRA_CSS = """
 .chap{page-break-before:always}
@@ -54,6 +64,12 @@ EXTRA_CSS = """
 .toc-v li{font-size:14px;line-height:2.0}
 .toc-v a{color:#25211D;text-decoration:none}
 .toc-v a:hover{color:#994433}
+.sutra{margin:22px 0 20px;padding:22px 26px 20px;border-left:4px solid #994433;background:#F1ECE0;font-size:17px;line-height:2.0;letter-spacing:.04em}
+.sutra .n{display:block;font-size:11.5px;letter-spacing:.22em;color:#994433;margin-bottom:10px}
+.om{display:inline-block;background:#EDE4D6;border:1px dashed #B08A6E;color:#7A3A22;padding:1px 8px;font-size:13px}
+.cold{margin:24px 0;padding:18px 22px;background:#EDE4D6;border:1px solid #C9AE93}
+.cold .h{font-size:12px;letter-spacing:.22em;color:#7A3A22;margin-bottom:8px}
+.foot{margin-top:32px;padding-top:14px;border-top:1px solid #D6CEBE;font-size:12.5px;color:#4A443C;line-height:1.9}
 """
 
 
