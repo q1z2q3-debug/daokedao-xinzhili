@@ -1,0 +1,64 @@
+<svg viewBox="0 0 780 400" xmlns="http://www.w3.org/2000/svg">
+<rect width="780" height="400" fill="#F1ECE0"/>
+<g font-family="serif">
+<text x="390" y="28" font-size="11.5" fill="#994433" text-anchor="middle" letter-spacing="3">一 条 二 十 四 年 的 带 子 · 一八九三 — 一九一八</text>
+<text x="390" y="48" font-size="9" fill="#4A443C" text-anchor="middle" letter-spacing="1">书 随 人 走 ： 从 韶 山 冲 到 一 师</text>
+
+<!-- 段一 -->
+<rect x="60" y="72" width="150" height="134" fill="#F7F0E6" stroke="#D6CEBE"/>
+<text x="74" y="94" font-size="11" fill="#994433">1893—1902</text>
+<text x="74" y="116" font-size="12.5" fill="#25211D" font-weight="600">韶山冲</text>
+<text x="74" y="140" font-size="9" fill="#4A443C">南岸·关公桥·桥头湾</text>
+<text x="74" y="158" font-size="9" fill="#4A443C">钟家湾·井湾里</text>
+<text x="74" y="176" font-size="9" fill="#4A443C">乌龟颈·东茅塘</text>
+<text x="74" y="196" font-size="8.5" fill="#4A443C">七处私塾，一部蒙学</text>
+
+<!-- 段二 -->
+<rect x="216" y="72" width="150" height="134" fill="#F4EDE3" stroke="#D6CEBE"/>
+<text x="230" y="94" font-size="11" fill="#994433">1902—1910</text>
+<text x="230" y="116" font-size="12.5" fill="#25211D" font-weight="600">读经 · 读史</text>
+<text x="230" y="140" font-size="9" fill="#4A443C">四书五经，七年</text>
+<text x="230" y="158" font-size="9" fill="#4A443C">《纲鉴类纂》《史记》</text>
+<text x="230" y="176" font-size="9" fill="#4A443C">《汉书》</text>
+<text x="230" y="196" font-size="8.5" fill="#4A443C">《盛世危言》（约）</text>
+
+<!-- 段三 -->
+<rect x="372" y="72" width="150" height="134" fill="#F1E9DD" stroke="#B08A6E"/>
+<text x="386" y="94" font-size="11" fill="#994433">1910—1912</text>
+<text x="386" y="116" font-size="12.5" fill="#25211D" font-weight="600">出乡关</text>
+<text x="386" y="140" font-size="9" fill="#4A443C">东山高小</text>
+<text x="386" y="158" font-size="9" fill="#4A443C">驻省中学·《民立报》</text>
+<text x="386" y="176" font-size="9" fill="#4A443C">新军半年·省立一中</text>
+<text x="386" y="196" font-size="8.5" fill="#4A443C">图书馆自修，见世界</text>
+
+<!-- 段四 -->
+<rect x="528" y="72" width="192" height="134" fill="#EDE2D3" stroke="#994433"/>
+<text x="542" y="94" font-size="11" fill="#994433">1913—1918</text>
+<text x="542" y="116" font-size="12.5" fill="#25211D" font-weight="600">一师五年半</text>
+<text x="542" y="140" font-size="9" fill="#4A443C">学友会·夜学·志愿军</text>
+<text x="542" y="158" font-size="9" fill="#4A443C">《体育之研究》1917.4</text>
+<text x="542" y="176" font-size="9" fill="#4A443C">新民学会 1918.4.14</text>
+<text x="542" y="196" font-size="8.5" fill="#4A443C">新民学会宗旨十二字</text>
+
+<!-- 时间轴 -->
+<line x1="60" y1="226" x2="712" y2="226" stroke="#994433"/>
+<polygon points="720,226 708,221 708,231" fill="#994433"/>
+<polygon points="60,226 72,221 72,231" fill="#D6CEBE"/>
+<text x="60" y="244" font-size="8.5" fill="#4A443C">一八九三</text>
+<text x="700" y="244" font-size="8.5" fill="#4A443C" text-anchor="end">一九一八</text>
+
+<!-- 三次看见 -->
+<text x="60" y="276" font-size="8.5" fill="#994433" letter-spacing="2">三 次 看 见</text>
+<circle cx="66" cy="296" r="3" fill="#994433"/>
+<text x="78" y="300" font-size="9" fill="#25211D">看见康梁：东山藏书阁，1910</text>
+<circle cx="286" cy="296" r="3" fill="#994433"/>
+<text x="298" y="300" font-size="9" fill="#25211D">看见世界地图：省立图书馆，1912</text>
+<circle cx="506" cy="296" r="3" fill="#994433"/>
+<text x="518" y="300" font-size="9" fill="#25211D">看见《新青年》：长沙</text>
+
+<line x1="60" y1="320" x2="720" y2="320" stroke="#D6CEBE"/>
+<text x="390" y="344" font-size="10" fill="#4A443C" text-anchor="middle">人换了地方，书换了层：蒙学 → 经史 → 时务 → 报刊 → 西学 → 新文化</text>
+<text x="390" y="366" font-size="9" fill="#25211D" text-anchor="middle">到他写《心之力》那一年，六层已经都在手里——只差一个答案</text>
+<text x="390" y="390" font-size="8" fill="#4A443C" text-anchor="middle" letter-spacing="1">本书不绘人像　只画义理　·　据《毛泽东年谱（1893—1949）》上卷</text>
+</g>
+</svg>
