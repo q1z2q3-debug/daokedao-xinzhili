@@ -55,6 +55,7 @@ EXTRA_CSS = (":root{--brown:#7C6D5C;--ochre:#994433}\n"
 @page{size:A4;margin:0}
 @media print{.cover{break-after:page;margin-bottom:0}}
 section.chap + section.chap{margin-top:104px;padding-top:52px;border-top:3px double #D6CEBE}
+.road{font-size:13px;line-height:1.95;color:#7C6D5C;border-left:2px solid #D6CEBE;padding:2px 0 2px 12px;margin:2px 0 22px;letter-spacing:.04em}
 .chap .cm{font-size:12px;letter-spacing:.24em;color:#994433;margin-bottom:10px}
 
 @media(max-width:660px){.page{padding:32px 18px 80px}}
