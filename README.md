@@ -6,6 +6,8 @@
 **母本（唯一内容源）**：`book/润泽说 道可道之心之力·母本.md`
 **章节排版源**：`book/src/*.html`
 **构建**：`python3 scripts/build_html.py --docs`
+**安卓安装包**：`docs/dl/daokedao-xinzhili-v2.7.0.apk`（2.7 MB，包名 `com.runze.daokedaoxinzhili`，零权限、断网可读，宋体两档内嵌）
+
 
 ## 七卷
 

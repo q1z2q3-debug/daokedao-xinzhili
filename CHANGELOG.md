@@ -1,5 +1,13 @@
 # 更新记录
 
+## APK v2.7.0（2026-12-06）
+
+首个安卓包：内容同 v2.7.0 终版，未动一字。
+
+- 工程 `dist/apk-xinzhili/`，手工链 aapt2 → javac 17 → d8 → zipalign → apksigner，产物 `docs/dl/daokedao-xinzhili-v2.7.0.apk`，2.73 MB，sha256 `5e84db7d…87387d37`。
+- 验收：清单 package=com.runze.daokedaoxinzhili、versionCode 2007000、minSdk 21／targetSdk 35、label「道可道之心之力」；签名 v1/v2/v3 全 true，证书 SHA-256 `AB46BEAD…`；zipalign 4 字节通过；`uses-permission` 0 条；包内 78 页、内部链接 26 条、断链 0；宋体 400/700 两档 woff2 已内嵌（字集 2,921 字）。
+- 图标：沿用系列纸墨赭印体例——纸底 `#F7F4EE`、朱框、单字「力」，无新绘图像。
+
 ## v2.7.0（2026-12-04）终版
 
 收尾：五件套对齐，统计归一，全书 76 目定稿。

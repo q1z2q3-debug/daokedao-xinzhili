@@ -1,0 +1,7 @@
+# APK 工程：资产与签名不进库
+dist/apk-*/app/src/main/assets/
+dist/apk-*/app/build/
+dist/apk-*/build/
+*.keystore
+*.jks
+*.idsig
